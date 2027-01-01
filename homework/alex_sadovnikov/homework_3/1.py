@@ -1,5 +1,5 @@
 a = 6
 b = 4
-print(a + b)
-print(a - b)
-print(a*b)
+print('Сумма чисел =',a + b)
+print('Разность чисел =',a - b)
+print('Произведение чисел =', a*b)
